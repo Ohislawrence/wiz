@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://wizsteam.com.ng/sitemap.xml
+
+# Crawl delay for polite crawling
+Crawl-delay: 10
+
+# Disallow admin and auth pages
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /register
+Disallow: /login
+Disallow: /password/
+Disallow: /_debugbar/
+Disallow: /storage/framework/
+Disallow: /vendor/
