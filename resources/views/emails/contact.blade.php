@@ -17,7 +17,7 @@
             padding: 40px 20px;
         }
         .header {
-            background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #EC4899 100%);
+            background: #0EA5E9;
             padding: 30px;
             border-radius: 16px 16px 0 0;
             text-align: center;
@@ -57,7 +57,7 @@
         }
         .message-box {
             background: #f8fafc;
-            border-left: 4px solid #6366F1;
+            border-left: 4px solid #0EA5E9;
             padding: 16px;
             border-radius: 8px;
             margin-top: 8px;
@@ -84,7 +84,7 @@
             <div class="field">
                 <div class="field-label">Email</div>
                 <div class="field-value">
-                    <a href="mailto:{{ $data['email'] }}" style="color: #6366F1;">{{ $data['email'] }}</a>
+                    <a href="mailto:{{ $data['email'] }}" style="color: #0EA5E9;">{{ $data['email'] }}</a>
                 </div>
             </div>
 
@@ -114,7 +114,7 @@
             <div class="footer">
                 <p>Sent from the Wiz STEAM Contact Form</p>
                 <p style="font-size: 12px; margin-top: 4px;">
-                    <a href="mailto:{{ $data['email'] }}" style="color: #6366F1;">Reply to {{ $data['first_name'] }} {{ $data['last_name'] }}</a>
+                    <a href="mailto:{{ $data['email'] }}" style="color: #0EA5E9;">Reply to {{ $data['first_name'] }} {{ $data['last_name'] }}</a>
                 </p>
             </div>
         </div>

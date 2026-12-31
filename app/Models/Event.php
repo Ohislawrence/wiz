@@ -3,7 +3,6 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
 class Event extends Model
@@ -61,7 +60,7 @@ class Event extends Model
         if (str_starts_with($value, 'http://') || str_starts_with($value, 'https://')) {
             return $value;
         }
-        return Storage::disk('public')->url($value);
+        return asset('storage/' . $value);
     }
 
     public function getRawOriginalFeaturedImage()

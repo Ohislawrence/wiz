@@ -77,14 +77,14 @@
             
             <!-- Open House 1 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="open-house" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-wiz-primary to-wiz-secondary flex items-center justify-center">
+                <div class="absolute inset-0 bg-wiz-primary flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="door-open" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">STEAM Open House</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-wiz-primary/80 text-white text-xs font-medium mb-2 inline-block">Open House</span>
                         <p class="text-white font-medium text-sm">Students showcasing their robotics projects to parents and visitors</p>
@@ -94,14 +94,14 @@
 
             <!-- Competition 1 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="competitions" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-wiz-secondary to-wiz-accent flex items-center justify-center">
+                <div class="absolute inset-0 bg-wiz-secondary flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="trophy" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Competition Winners</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-wiz-secondary/80 text-white text-xs font-medium mb-2 inline-block">Competition</span>
                         <p class="text-white font-medium text-sm">Our schools won big at the regional STEAM competition</p>
@@ -111,14 +111,14 @@
 
             <!-- Training 1 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="training" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-wiz-accent to-orange-400 flex items-center justify-center">
+                <div class="absolute inset-0 bg-wiz-accent flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="users" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Teacher Training</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-wiz-accent/80 text-white text-xs font-medium mb-2 inline-block">Training</span>
                         <p class="text-white font-medium text-sm">Train-to-train workshop for educators on STEAM delivery</p>
@@ -128,14 +128,14 @@
 
             <!-- Project 1 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="projects" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-wiz-success to-teal-400 flex items-center justify-center">
+                <div class="absolute inset-0 bg-wiz-success flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="cpu" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Robot Build</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-wiz-success/80 text-white text-xs font-medium mb-2 inline-block">Project</span>
                         <p class="text-white font-medium text-sm">Student-built autonomous robot using Chim:bit kit</p>
@@ -145,16 +145,16 @@
 
             <!-- Open House 2 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="open-house" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center">
+                <div class="absolute inset-0 bg-sky-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="presentation" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Project Demo</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
-                        <span class="px-2 py-1 rounded-full bg-indigo-500/80 text-white text-xs font-medium mb-2 inline-block">Open House</span>
+                        <span class="px-2 py-1 rounded-full bg-sky-500/80 text-white text-xs font-medium mb-2 inline-block">Open House</span>
                         <p class="text-white font-medium text-sm">Students presenting their AI-powered projects to the community</p>
                     </div>
                 </div>
@@ -162,14 +162,14 @@
 
             <!-- Competition 2 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="competitions" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-red-500 to-pink-500 flex items-center justify-center">
+                <div class="absolute inset-0 bg-pink-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="award" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Awards Ceremony</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-red-500/80 text-white text-xs font-medium mb-2 inline-block">Competition</span>
                         <p class="text-white font-medium text-sm">STEAM Awards celebrating outstanding student innovation</p>
@@ -179,14 +179,14 @@
 
             <!-- Training 2 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="training" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-cyan-500 to-blue-500 flex items-center justify-center">
+                <div class="absolute inset-0 bg-sky-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="laptop" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Coding Session</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-cyan-500/80 text-white text-xs font-medium mb-2 inline-block">Training</span>
                         <p class="text-white font-medium text-sm">Hands-on coding workshop during STEAM Now holiday camp</p>
@@ -196,14 +196,14 @@
 
             <!-- Project 2 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="projects" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center">
+                <div class="absolute inset-0 bg-emerald-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="smartphone" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">App Development</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-emerald-500/80 text-white text-xs font-medium mb-2 inline-block">Project</span>
                         <p class="text-white font-medium text-sm">Mobile app built by a 12-year-old addressing SDG goals</p>
@@ -213,16 +213,16 @@
 
             <!-- Open House 3 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="open-house" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-violet-500 to-fuchsia-500 flex items-center justify-center">
+                <div class="absolute inset-0 bg-pink-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="sparkles" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Talent Hunt</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
-                        <span class="px-2 py-1 rounded-full bg-violet-500/80 text-white text-xs font-medium mb-2 inline-block">Open House</span>
+                        <span class="px-2 py-1 rounded-full bg-pink-500/80 text-white text-xs font-medium mb-2 inline-block">Open House</span>
                         <p class="text-white font-medium text-sm">STEAM Talent Hunt discovering exceptional young innovators</p>
                     </div>
                 </div>
@@ -230,16 +230,16 @@
 
             <!-- Competition 3 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="competitions" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center">
+                <div class="absolute inset-0 bg-yellow-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="medal" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Champions</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
-                        <span class="px-2 py-1 rounded-full bg-amber-500/80 text-white text-xs font-medium mb-2 inline-block">Competition</span>
+                        <span class="px-2 py-1 rounded-full bg-yellow-500/80 text-white text-xs font-medium mb-2 inline-block">Competition</span>
                         <p class="text-white font-medium text-sm">Winning team celebrating their victory at the national STEAM challenge</p>
                     </div>
                 </div>
@@ -247,14 +247,14 @@
 
             <!-- Training 3 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="training" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-rose-500 to-pink-600 flex items-center justify-center">
+                <div class="absolute inset-0 bg-pink-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="graduation-cap" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Certification</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-rose-500/80 text-white text-xs font-medium mb-2 inline-block">Training</span>
                         <p class="text-white font-medium text-sm">Teachers receiving their STEAM certification after completing training</p>
@@ -264,14 +264,14 @@
 
             <!-- Project 3 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="projects" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-sky-500 to-indigo-500 flex items-center justify-center">
+                <div class="absolute inset-0 bg-sky-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="gamepad-2" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Game Design</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-sky-500/80 text-white text-xs font-medium mb-2 inline-block">Project</span>
                         <p class="text-white font-medium text-sm">Video game designed and coded by students during STEAM camp</p>
@@ -281,14 +281,14 @@
 
             <!-- Open House 4 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="open-house" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-lime-500 to-green-500 flex items-center justify-center">
+                <div class="absolute inset-0 bg-green-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="users-round" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Parent Day</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-lime-500/80 text-white text-xs font-medium mb-2 inline-block">Open House</span>
                         <p class="text-white font-medium text-sm">Parents engaging with their children's STEAM projects firsthand</p>
@@ -298,16 +298,16 @@
 
             <!-- Competition 4 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="competitions" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-fuchsia-600 to-purple-700 flex items-center justify-center">
+                <div class="absolute inset-0 bg-emerald-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="zap" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Hackathon</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
-                        <span class="px-2 py-1 rounded-full bg-fuchsia-600/80 text-white text-xs font-medium mb-2 inline-block">Competition</span>
+                        <span class="px-2 py-1 rounded-full bg-emerald-500/80 text-white text-xs font-medium mb-2 inline-block">Competition</span>
                         <p class="text-white font-medium text-sm">Intense problem-solving during the STEAM hackathon challenge</p>
                     </div>
                 </div>
@@ -315,14 +315,14 @@
 
             <!-- Training 4 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="training" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-teal-500 to-cyan-600 flex items-center justify-center">
+                <div class="absolute inset-0 bg-teal-500 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="microscope" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Lab Setup</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-teal-500/80 text-white text-xs font-medium mb-2 inline-block">Training</span>
                         <p class="text-white font-medium text-sm">Setting up a new STEAM lab at a partner school</p>
@@ -332,14 +332,14 @@
 
             <!-- Project 4 -->
             <div class="gallery-item scroll-reveal group relative aspect-square rounded-2xl overflow-hidden cursor-pointer" data-category="projects" onclick="openLightbox(this)">
-                <div class="absolute inset-0 bg-gradient-to-br from-yellow-400 to-amber-500 flex items-center justify-center">
+                <div class="absolute inset-0 bg-yellow-400 flex items-center justify-center">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="text-center text-white p-4">
                         <i data-lucide="palette" class="w-10 h-10 mx-auto mb-2 opacity-80"></i>
                         <p class="font-outfit font-bold text-sm">Digital Art</p>
                     </div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
                     <div>
                         <span class="px-2 py-1 rounded-full bg-yellow-500/80 text-white text-xs font-medium mb-2 inline-block">Project</span>
                         <p class="text-white font-medium text-sm">Creative digital artwork combining technology and artistic expression</p>
@@ -410,7 +410,7 @@
         </button>
         
         <div class="max-w-4xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl" id="lightbox-content">
-            <div class="aspect-video bg-gradient-to-br from-wiz-primary to-wiz-secondary flex items-center justify-center relative">
+            <div class="aspect-video bg-wiz-primary flex items-center justify-center relative">
                 <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                 <div class="text-center text-white p-8" id="lightbox-icon-container">
                     <i data-lucide="image" class="w-20 h-20 mx-auto mb-4 opacity-60" id="lightbox-icon"></i>

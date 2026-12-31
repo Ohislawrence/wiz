@@ -10,7 +10,7 @@
     <meta name="keywords" content="@yield('meta_keywords', 'STEAM education Nigeria, robotics for kids Nigeria, coding for children, teacher training Nigeria, Wiz STEAM, 21st century skills, K-12 STEM education, educational technology Nigeria, smart start STEAM, chimbit robotics kit')">
     <meta name="author" content="Wiz STEAM by Educational Resource Concept">
     <meta name="robots" content="@yield('meta_robots', 'index, follow')">
-    <meta name="theme-color" content="#6366F1">
+    <meta name="theme-color" content="#0EA5E9">
     <meta name="application-name" content="Wiz STEAM">
     <meta name="generator" content="Wiz STEAM CMS">
 
@@ -67,6 +67,7 @@
             },
             "sameAs": [
                 "https://instagram.com/wizsteam",
+                "https://www.instagram.com/chim.bit_robotics_kits/",
                 "https://youtube.com/@WizSTEAMNigeria"
             ],
             "address": {
@@ -103,7 +104,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/logo/favicon.png') }}">
     <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/logo/favicon.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/logo/favicon.png') }}">
-    <meta name="msapplication-TileColor" content="#6366F1">
+    <meta name="msapplication-TileColor" content="#0EA5E9">
 
     {{-- Fonts --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,13 +131,13 @@
                     },
                     colors: {
                         'wiz': {
-                            primary: '#6366F1',
-                            secondary: '#8B5CF6',
+                            primary: '#0EA5E9',
+                            secondary: '#10B981',
                             accent: '#EC4899',
                             dark: '#0F172A',
                             light: '#F8FAFC',
-                            success: '#10B981',
-                            warning: '#F59E0B',
+                            success: '#22C55E',
+                            warning: '#EAB308',
                         }
                     },
                     animation: {
@@ -177,45 +178,37 @@
         }
 
         .gradient-text {
-            background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #EC4899 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+            color: #0EA5E9;
         }
 
         .gradient-bg {
-            background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #EC4899 100%);
-            background-size: 200% 200%;
+            background: #0EA5E9;
         }
 
         .mesh-bg {
             background-color: #0F172A;
-            background-image:
-                radial-gradient(at 40% 20%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
-                radial-gradient(at 80% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
-                radial-gradient(at 0% 50%, rgba(236, 72, 153, 0.1) 0px, transparent 50%),
-                radial-gradient(at 80% 50%, rgba(99, 102, 241, 0.1) 0px, transparent 50%),
-                radial-gradient(at 0% 100%, rgba(139, 92, 246, 0.15) 0px, transparent 50%);
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2338BDF8' stroke-opacity='0.07'%3E%3Cpath d='M40 0H0V40'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 40px 40px;
         }
 
         .hero-blob {
             position: absolute;
             border-radius: 50%;
-            filter: blur(80px);
-            opacity: 0.4;
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            opacity: 0.5;
             animation: float 8s ease-in-out infinite;
         }
 
         .stat-card { transition: all 0.3s ease; }
         .stat-card:hover {
             transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2);
+            box-shadow: 0 20px 40px rgba(14, 165, 233, 0.22);
         }
 
         .service-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
         .service-card:hover {
             transform: translateY(-12px) scale(1.02);
-            box-shadow: 0 25px 50px rgba(99, 102, 241, 0.15);
+            box-shadow: 0 25px 50px rgba(14, 165, 233, 0.18);
         }
 
         .nav-link { position: relative; }
@@ -226,7 +219,7 @@
             left: 0;
             width: 0;
             height: 2px;
-            background: linear-gradient(90deg, #6366F1, #EC4899);
+            background: #0EA5E9;
             transition: width 0.3s ease;
         }
         .nav-link:hover::after { width: 100%; }
@@ -243,7 +236,7 @@
             left: 0;
             z-index: 1000;
             padding: 8px 16px;
-            background: #6366F1;
+            background: #0EA5E9;
             color: white;
             text-decoration: none;
             transition: top 0.2s;
@@ -253,8 +246,8 @@
         /* Custom scrollbar */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #0F172A; }
-        ::-webkit-scrollbar-thumb { background: #6366F1; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #8B5CF6; }
+        ::-webkit-scrollbar-thumb { background: #0EA5E9; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #10B981; }
 
         /* Respect reduced motion preferences */
         @media (prefers-reduced-motion: reduce) {
@@ -299,6 +292,12 @@
 
                 {{-- CTA Button --}}
                 <div class="hidden md:flex items-center gap-4">
+                    <a href="{{ route('frontpages.cart') }}" class="relative p-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white hover:bg-white hover:text-wiz-dark transition-all duration-300" aria-label="View cart">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        @if(session('cart'))
+                            <span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-wiz-accent text-white text-xs font-bold flex items-center justify-center">{{ array_sum(session('cart')) }}</span>
+                        @endif
+                    </a>
                     <a href="{{ route('frontpages.contact') }}" class="px-6 py-2.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white font-medium text-sm hover:bg-white hover:text-wiz-dark transition-all duration-300" aria-label="Get Started - Contact us">
                         Get Started
                     </a>
@@ -354,6 +353,9 @@
                         <a href="https://instagram.com/wizsteam" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-wiz-primary transition-colors" aria-label="Follow Wiz STEAM on Instagram">
                             <i data-lucide="instagram" class="w-5 h-5" aria-hidden="true"></i>
                         </a>
+                        <a href="https://www.instagram.com/chim.bit_robotics_kits/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-wiz-primary transition-colors" aria-label="Follow chim.bit Robotics Kits on Instagram">
+                            <i data-lucide="instagram" class="w-5 h-5" aria-hidden="true"></i>
+                        </a>
                         <a href="https://youtube.com/@WizSTEAMNigeria" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-red-500 transition-colors" aria-label="Subscribe to Wiz STEAM on YouTube">
                             <i data-lucide="youtube" class="w-5 h-5" aria-hidden="true"></i>
                         </a>
@@ -396,8 +398,16 @@
                             <a href="mailto:wizsteamnigeria@gmail.com" class="text-slate-400 text-sm hover:text-white transition-colors" aria-label="Email us at wizsteamnigeria@gmail.com">wizsteamnigeria@gmail.com</a>
                         </li>
                         <li class="flex items-start gap-3">
+                            <i data-lucide="mail" class="w-5 h-5 text-wiz-primary mt-0.5" aria-hidden="true"></i>
+                            <a href="mailto:wizsteammanagement@gmail.com" class="text-slate-400 text-sm hover:text-white transition-colors" aria-label="Email us at wizsteammanagement@gmail.com">wizsteammanagement@gmail.com</a>
+                        </li>
+                        <li class="flex items-start gap-3">
                             <i data-lucide="phone" class="w-5 h-5 text-wiz-primary mt-0.5" aria-hidden="true"></i>
                             <a href="tel:+2349074022886" class="text-slate-400 text-sm hover:text-white transition-colors" aria-label="Call us at +234 907 402 2886">+234 907 402 2886</a>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="phone" class="w-5 h-5 text-wiz-primary mt-0.5" aria-hidden="true"></i>
+                            <a href="tel:+2349159748589" class="text-slate-400 text-sm hover:text-white transition-colors" aria-label="Call us at 0915 974 8589">0915 974 8589</a>
                         </li>
                         <li class="flex items-start gap-3">
                             <i data-lucide="map-pin" class="w-5 h-5 text-wiz-primary mt-0.5" aria-hidden="true"></i>

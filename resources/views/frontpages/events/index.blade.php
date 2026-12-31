@@ -64,7 +64,7 @@
         <div class="grid md:grid-cols-3 gap-8">
             @foreach($upcomingEvents as $event)
                 <a href="{{ route('frontpages.events.show', $event->slug) }}" class="scroll-reveal group bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                    <div class="h-48 bg-gradient-to-br from-wiz-primary to-wiz-secondary relative overflow-hidden">
+                    <div class="h-48 bg-wiz-primary relative overflow-hidden">
                         @if($event->featured_image)
                             <img src="{{ $event->featured_image }}" alt="{{ $event->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         @else
@@ -132,7 +132,7 @@
             @forelse($events as $event)
                 <article class="event-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300 group" data-category="{{ $event->category }}">
                     <a href="{{ route('frontpages.events.show', $event->slug) }}">
-                        <div class="h-48 bg-gradient-to-br from-wiz-secondary to-wiz-accent relative overflow-hidden">
+                        <div class="h-48 bg-wiz-secondary relative overflow-hidden">
                             @if($event->featured_image)
                                 <img src="{{ $event->featured_image }}" alt="{{ $event->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             @else

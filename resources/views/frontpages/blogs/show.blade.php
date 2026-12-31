@@ -110,7 +110,7 @@
             </h1>
             
             <div class="flex items-center gap-3">
-                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-wiz-primary to-wiz-secondary flex items-center justify-center text-white font-bold">{{ substr($blog->author->name, 0, 1) }}</div>
+                <div class="w-12 h-12 rounded-full bg-wiz-primary flex items-center justify-center text-white font-bold">{{ substr($blog->author->name, 0, 1) }}</div>
                 <div>
                     <p class="text-white font-medium">{{ $blog->author->name }}</p>
                     <p class="text-white/60 text-sm">Author</p>
@@ -129,7 +129,7 @@
                     <img src="{{ $blog->featured_image }}" alt="{{ $blog->title }}" class="w-full h-full object-cover">
                 </div>
             @else
-                <div class="h-64 sm:h-80 rounded-2xl bg-gradient-to-br from-wiz-primary to-wiz-secondary mb-10 flex items-center justify-center relative overflow-hidden">
+                <div class="h-64 sm:h-80 rounded-2xl bg-wiz-primary mb-10 flex items-center justify-center relative overflow-hidden">
                     <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.1\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
                     <div class="relative text-center text-white">
                         <i data-lucide="lightbulb" class="w-16 h-16 mx-auto mb-4"></i>
@@ -176,7 +176,7 @@
         <div class="grid md:grid-cols-3 gap-8">
             @forelse($relatedBlogs as $related)
                 <a href="{{ route('frontpages.blogs.show', $related->slug) }}" class="scroll-reveal bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-lg transition-all duration-300 group">
-                    <div class="h-40 bg-gradient-to-br from-wiz-primary to-wiz-secondary relative overflow-hidden">
+                    <div class="h-40 bg-wiz-primary relative overflow-hidden">
                         @if($related->featured_image)
                             <img src="{{ $related->featured_image }}" alt="{{ $related->title }}" class="w-full h-full object-cover">
                         @else

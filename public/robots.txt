@@ -16,3 +16,9 @@ Disallow: /password/
 Disallow: /_debugbar/
 Disallow: /storage/framework/
 Disallow: /vendor/
+
+# Disallow e-commerce checkout/order pages (noindex pages)
+Disallow: /cart
+Disallow: /checkout
+Disallow: /order/
+Disallow: /paystack/

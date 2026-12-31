@@ -72,7 +72,7 @@
 
 <!-- Chim:bit -->
 <section id="chimbit" class="py-24 bg-white relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-wiz-primary/5 to-transparent"></div>
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
@@ -123,7 +123,7 @@
                     </div>
                 </div>
 
-                <div class="bg-gradient-to-r from-wiz-primary/5 to-wiz-secondary/5 rounded-xl p-6 border border-wiz-primary/10">
+                <div class="bg-wiz-primary/5 rounded-xl p-6 border border-wiz-primary/10">
                     <p class="text-slate-700 italic text-sm leading-relaxed">
                         "To empower every child to engineer solutions to real-life problems, foster the 21st century skill in them, and bring their imagination alive."
                     </p>
@@ -139,15 +139,15 @@
 
             <div class="scroll-reveal order-1 lg:order-2 relative">
                 <div class="relative">
-                    <div class="absolute -inset-4 bg-gradient-to-br from-wiz-primary to-wiz-secondary rounded-3xl opacity-20 blur-2xl"></div>
+                    <div class="absolute -inset-4 bg-wiz-primary rounded-3xl opacity-20 blur-2xl"></div>
                     <div class="relative bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
                                                 <div class="aspect-square rounded-xl overflow-hidden mb-6">
                                 @if(file_exists(public_path('images/products/chim_bit.JPG')))
                                     <img src="{{ asset('images/products/chim_bit.JPG') }}" alt="Chim:bit" class="w-full h-full object-cover">
                                 @else
-                                    <div class="w-full h-full bg-gradient-to-br from-wiz-primary/10 to-wiz-secondary/10 flex items-center justify-center">
+                                    <div class="w-full h-full bg-wiz-primary/10 flex items-center justify-center">
                                         <div class="text-center">
-                                            <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-wiz-primary to-wiz-secondary flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-primary/20">
+                                            <div class="w-24 h-24 rounded-2xl bg-wiz-primary flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-primary/20">
                                                 <i data-lucide="blocks" class="w-12 h-12 text-white"></i>
                                             </div>
                                             <p class="font-outfit font-bold text-xl text-slate-800">Chim:bit</p>
@@ -188,21 +188,21 @@
 
 <!-- STEAM Curriculum -->
 <section id="curriculum" class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-wiz-secondary/5 to-transparent"></div>
+    <div class="absolute inset-0 bg-wiz-secondary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
             <div class="scroll-reveal relative">
                 <div class="relative">
-                    <div class="absolute -inset-4 bg-gradient-to-br from-wiz-secondary to-wiz-accent rounded-3xl opacity-20 blur-2xl"></div>
+                    <div class="absolute -inset-4 bg-wiz-secondary rounded-3xl opacity-20 blur-2xl"></div>
                     <div class="relative bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
                                                 <div class="aspect-square rounded-xl overflow-hidden mb-6">
                                 @if(file_exists(public_path('images/products/stem_education.JPG')))
                                     <img src="{{ asset('images/products/stem_education.JPG') }}" alt="STEAM Curriculum" class="w-full h-full object-cover">
                                 @else
-                                    <div class="w-full h-full bg-gradient-to-br from-wiz-secondary/10 to-wiz-accent/10 flex items-center justify-center">
+                                    <div class="w-full h-full bg-wiz-secondary/10 flex items-center justify-center">
                                         <div class="text-center">
-                                            <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-wiz-secondary to-wiz-accent flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-secondary/20">
+                                            <div class="w-24 h-24 rounded-2xl bg-wiz-secondary flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-secondary/20">
                                                 <i data-lucide="book-marked" class="w-12 h-12 text-white"></i>
                                             </div>
                                             <p class="font-outfit font-bold text-xl text-slate-800">STEAM Curriculum</p>
@@ -285,14 +285,14 @@
                     </div>
                 </div>
 
-                <div class="bg-gradient-to-r from-wiz-secondary/5 to-wiz-accent/5 rounded-xl p-6 border border-wiz-secondary/10">
+                <div class="bg-wiz-secondary/5 rounded-xl p-6 border border-wiz-secondary/10">
                     <p class="text-slate-700 italic text-sm leading-relaxed">
                         "To aid educational stakeholders to implement STEAM education by empowering children to explore, invent and innovate."
                     </p>
                 </div>
 
                 <div class="mt-8">
-                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-wiz-secondary to-wiz-accent text-white font-semibold hover:shadow-lg hover:shadow-wiz-secondary/30 transition-all duration-300 group">
+                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-wiz-secondary text-white font-semibold hover:shadow-lg hover:shadow-wiz-secondary/30 transition-all duration-300 group">
                         Get the Curriculum
                         <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
                     </a>
@@ -304,7 +304,7 @@
 
 <!-- Activity Books -->
 <section id="activity-books" class="py-24 bg-white relative overflow-hidden">
-    <div class="absolute top-0 left-0 w-1/3 h-full bg-gradient-to-r from-wiz-accent/5 to-transparent"></div>
+    <div class="absolute top-0 left-0 w-1/3 h-full bg-wiz-accent/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
@@ -323,7 +323,7 @@
                         <span class="px-3 py-1.5 rounded-full bg-wiz-accent/10 text-wiz-accent text-xs font-medium">Animation</span>
                         <span class="px-3 py-1.5 rounded-full bg-wiz-success/10 text-wiz-success text-xs font-medium">AI</span>
                         <span class="px-3 py-1.5 rounded-full bg-wiz-warning/10 text-wiz-warning text-xs font-medium">Mobile App Dev</span>
-                        <span class="px-3 py-1.5 rounded-full bg-indigo-100 text-indigo-600 text-xs font-medium">SDGs</span>
+                        <span class="px-3 py-1.5 rounded-full bg-sky-100 text-sky-600 text-xs font-medium">SDGs</span>
                     </div>
                 </div>
 
@@ -354,14 +354,14 @@
                     </div>
                 </div>
 
-                <div class="bg-gradient-to-r from-wiz-accent/5 to-orange-400/5 rounded-xl p-6 border border-wiz-accent/10">
+                <div class="bg-wiz-accent/5 rounded-xl p-6 border border-wiz-accent/10">
                     <p class="text-slate-700 italic text-sm leading-relaxed">
                         "To reinforce the learning, practice key skills and allow them to absorb information in an active way and empower every child to develop solutions that address social and environmental issues."
                     </p>
                 </div>
 
                 <div class="mt-8">
-                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-wiz-accent to-orange-400 text-white font-semibold hover:shadow-lg hover:shadow-wiz-accent/30 transition-all duration-300 group">
+                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-wiz-accent text-white font-semibold hover:shadow-lg hover:shadow-wiz-accent/30 transition-all duration-300 group">
                         Order Activity Books
                         <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
                     </a>
@@ -370,15 +370,15 @@
 
             <div class="scroll-reveal order-1 lg:order-2 relative">
                 <div class="relative">
-                    <div class="absolute -inset-4 bg-gradient-to-br from-wiz-accent to-orange-400 rounded-3xl opacity-20 blur-2xl"></div>
+                    <div class="absolute -inset-4 bg-wiz-accent rounded-3xl opacity-20 blur-2xl"></div>
                     <div class="relative bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
                                                 <div class="aspect-square rounded-xl overflow-hidden mb-6">
                                 @if(file_exists(public_path('images/products/digital_literacy.JPG')))
                                     <img src="{{ asset('images/products/digital_literacy.JPG') }}" alt="Activity Books" class="w-full h-full object-cover">
                                 @else
-                                    <div class="w-full h-full bg-gradient-to-br from-wiz-accent/10 to-orange-400/10 flex items-center justify-center">
+                                    <div class="w-full h-full bg-wiz-accent/10 flex items-center justify-center">
                                         <div class="text-center">
-                                            <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-wiz-accent to-orange-400 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-accent/20">
+                                            <div class="w-24 h-24 rounded-2xl bg-wiz-accent flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-accent/20">
                                                 <i data-lucide="pencil" class="w-12 h-12 text-white"></i>
                                             </div>
                                             <p class="font-outfit font-bold text-xl text-slate-800">Activity Books</p>
@@ -389,19 +389,19 @@
                             </div>
                         
                         <div class="grid grid-cols-5 gap-2">
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-primary/20 to-wiz-primary/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-primary/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-primary">1</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-secondary/20 to-wiz-secondary/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-secondary/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-secondary">2</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-accent/20 to-wiz-accent/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-accent/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-accent">3</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-success/20 to-wiz-success/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-success/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-success">4</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-warning/20 to-wiz-warning/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-warning/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-warning">5</span>
                             </div>
                         </div>
@@ -415,21 +415,21 @@
 
 <!-- Teachers Guide -->
 <section id="teachers-guide" class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-wiz-success/5 to-transparent"></div>
+    <div class="absolute inset-0 bg-wiz-success/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
             <div class="scroll-reveal relative">
                 <div class="relative">
-                    <div class="absolute -inset-4 bg-gradient-to-br from-wiz-success to-teal-400 rounded-3xl opacity-20 blur-2xl"></div>
+                    <div class="absolute -inset-4 bg-wiz-success rounded-3xl opacity-20 blur-2xl"></div>
                     <div class="relative bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
                                                 <div class="aspect-square rounded-xl overflow-hidden mb-6">
                                 @if(file_exists(public_path('images/products/teachers_guide.JPG')))
                                     <img src="{{ asset('images/products/teachers_guide.JPG') }}" alt="Teachers Guide" class="w-full h-full object-cover">
                                 @else
-                                    <div class="w-full h-full bg-gradient-to-br from-wiz-success/10 to-teal-400/10 flex items-center justify-center">
+                                    <div class="w-full h-full bg-wiz-success/10 flex items-center justify-center">
                                         <div class="text-center">
-                                            <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-wiz-success to-teal-400 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-success/20">
+                                            <div class="w-24 h-24 rounded-2xl bg-wiz-success flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-success/20">
                                                 <i data-lucide="clipboard-list" class="w-12 h-12 text-white"></i>
                                             </div>
                                             <p class="font-outfit font-bold text-xl text-slate-800">Teachers Guide</p>
@@ -497,14 +497,14 @@
                     </div>
                 </div>
 
-                <div class="bg-gradient-to-r from-wiz-success/5 to-teal-400/5 rounded-xl p-6 border border-wiz-success/10">
+                <div class="bg-wiz-success/5 rounded-xl p-6 border border-wiz-success/10">
                     <p class="text-slate-700 italic text-sm leading-relaxed">
                         "To aid teachers to implement STEAM education by empowering children to explore, invent and innovate."
                     </p>
                 </div>
 
                 <div class="mt-8">
-                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-wiz-success to-teal-400 text-white font-semibold hover:shadow-lg hover:shadow-wiz-success/30 transition-all duration-300 group">
+                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-wiz-success text-white font-semibold hover:shadow-lg hover:shadow-wiz-success/30 transition-all duration-300 group">
                         Get Teachers Guide
                         <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
                     </a>
@@ -516,7 +516,7 @@
 
 <!-- Digital Literacy Textbooks -->
 <section id="textbooks" class="py-24 bg-white relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-wiz-warning/5 to-transparent"></div>
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-wiz-warning/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
@@ -566,7 +566,7 @@
                 </div>
 
                 <div class="mt-8">
-                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-wiz-warning to-amber-500 text-white font-semibold hover:shadow-lg hover:shadow-wiz-warning/30 transition-all duration-300 group">
+                    <a href="{{ route('frontpages.contact') }}?subject=product-inquiry" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-wiz-warning text-white font-semibold hover:shadow-lg hover:shadow-wiz-warning/30 transition-all duration-300 group">
                         Order Textbooks
                         <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
                     </a>
@@ -575,15 +575,15 @@
 
             <div class="scroll-reveal order-1 lg:order-2 relative">
                 <div class="relative">
-                    <div class="absolute -inset-4 bg-gradient-to-br from-wiz-warning to-amber-500 rounded-3xl opacity-20 blur-2xl"></div>
+                    <div class="absolute -inset-4 bg-wiz-warning rounded-3xl opacity-20 blur-2xl"></div>
                     <div class="relative bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
                                                 <div class="aspect-square rounded-xl overflow-hidden mb-6">
                                 @if(file_exists(public_path('images/products/digital_literacy.JPG')))
                                     <img src="{{ asset('images/products/digital_literacy.JPG') }}" alt="Digital Literacy Textbooks" class="w-full h-full object-cover">
                                 @else
-                                    <div class="w-full h-full bg-gradient-to-br from-wiz-warning/10 to-amber-500/10 flex items-center justify-center">
+                                    <div class="w-full h-full bg-wiz-warning/10 flex items-center justify-center">
                                         <div class="text-center">
-                                            <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-wiz-warning to-amber-500 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-warning/20">
+                                            <div class="w-24 h-24 rounded-2xl bg-wiz-warning flex items-center justify-center mx-auto mb-4 shadow-lg shadow-wiz-warning/20">
                                                 <i data-lucide="book-open" class="w-12 h-12 text-white"></i>
                                             </div>
                                             <p class="font-outfit font-bold text-xl text-slate-800">Digital Literacy</p>
@@ -594,19 +594,19 @@
                             </div>
                         
                         <div class="grid grid-cols-5 gap-2">
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-warning/20 to-wiz-warning/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-warning/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-warning text-xs">P1</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-warning/20 to-wiz-warning/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-warning/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-warning text-xs">P2</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-warning/20 to-wiz-warning/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-warning/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-warning text-xs">P3</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-warning/20 to-wiz-warning/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-warning/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-warning text-xs">S1</span>
                             </div>
-                            <div class="aspect-[3/4] rounded-lg bg-gradient-to-b from-wiz-warning/20 to-wiz-warning/5 flex items-center justify-center">
+                            <div class="aspect-[3/4] rounded-lg bg-wiz-warning/10 flex items-center justify-center">
                                 <span class="font-outfit font-bold text-wiz-warning text-xs">S2</span>
                             </div>
                         </div>
@@ -620,7 +620,7 @@
 
 <!-- Product Comparison -->
 <section class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-wiz-primary/5 to-transparent"></div>
+    <div class="absolute inset-0 bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="text-center mb-16 scroll-reveal">
@@ -632,7 +632,7 @@
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <!-- Chim:bit -->
             <div class="scroll-reveal bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="h-2 bg-gradient-to-r from-wiz-primary to-wiz-secondary"></div>
+                <div class="h-2 bg-wiz-primary"></div>
                 <div class="p-6">
                     <div class="w-12 h-12 rounded-xl bg-wiz-primary/10 flex items-center justify-center mb-4">
                         <i data-lucide="blocks" class="w-6 h-6 text-wiz-primary"></i>
@@ -661,7 +661,7 @@
 
             <!-- Curriculum -->
             <div class="scroll-reveal bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="h-2 bg-gradient-to-r from-wiz-secondary to-wiz-accent"></div>
+                <div class="h-2 bg-wiz-secondary"></div>
                 <div class="p-6">
                     <div class="w-12 h-12 rounded-xl bg-wiz-secondary/10 flex items-center justify-center mb-4">
                         <i data-lucide="book-marked" class="w-6 h-6 text-wiz-secondary"></i>
@@ -690,7 +690,7 @@
 
             <!-- Activity Books -->
             <div class="scroll-reveal bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="h-2 bg-gradient-to-r from-wiz-accent to-orange-400"></div>
+                <div class="h-2 bg-wiz-accent"></div>
                 <div class="p-6">
                     <div class="w-12 h-12 rounded-xl bg-wiz-accent/10 flex items-center justify-center mb-4">
                         <i data-lucide="pencil" class="w-6 h-6 text-wiz-accent"></i>
@@ -719,7 +719,7 @@
 
             <!-- Teachers Guide -->
             <div class="scroll-reveal bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="h-2 bg-gradient-to-r from-wiz-success to-teal-400"></div>
+                <div class="h-2 bg-wiz-success"></div>
                 <div class="p-6">
                     <div class="w-12 h-12 rounded-xl bg-wiz-success/10 flex items-center justify-center mb-4">
                         <i data-lucide="clipboard-list" class="w-6 h-6 text-wiz-success"></i>

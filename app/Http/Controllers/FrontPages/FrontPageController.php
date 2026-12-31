@@ -6,6 +6,10 @@ use App\Http\Controllers\Controller;
 use App\Mail\ContactMail;
 use App\Models\Blog;
 use App\Models\Event;
+use App\Models\Product;
+use App\Models\Program;
+use App\Models\Setting;
+use App\Models\Testimonial;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Log;
@@ -25,13 +29,31 @@ class FrontPageController extends Controller
             ->take(3)
             ->get();
 
-        $upcomingEvents = Event::published()
-            ->upcoming()
+        $events = Event::published()
             ->latest('start_date')
             ->take(3)
             ->get();
 
-        return view('frontpages.home', compact('latestBlogs', 'upcomingEvents'));
+        $programs = Program::published()
+            ->ordered()
+            ->take(3)
+            ->get();
+
+        $testimonials = Testimonial::published()
+            ->ordered()
+            ->get();
+
+        $testimonialVideoId = Setting::youtubeId(Setting::get('testimonial_video_url'));
+
+        $heroBackgroundImage = Setting::get('hero_background_image');
+
+        $products = Product::published()
+            ->orderByDesc('is_featured')
+            ->orderBy('id')
+            ->take(4)
+            ->get();
+
+        return view('frontpages.home', compact('latestBlogs', 'events', 'programs', 'testimonials', 'testimonialVideoId', 'heroBackgroundImage', 'products'));
     }
 
     /**
@@ -47,7 +69,29 @@ class FrontPageController extends Controller
      */
     public function programs()
     {
-        return view('frontpages.programs');
+        $programs = Program::published()
+            ->ordered()
+            ->get();
+
+        return view('frontpages.programs', compact('programs'));
+    }
+
+    /**
+     * Display a single published program.
+     */
+    public function programShow($slug)
+    {
+        $program = Program::published()
+            ->where('slug', $slug)
+            ->firstOrFail();
+
+        $relatedPrograms = Program::published()
+            ->where('id', '!=', $program->id)
+            ->ordered()
+            ->take(3)
+            ->get();
+
+        return view('frontpages.programs.show', compact('program', 'relatedPrograms'));
     }
 
     /**
@@ -190,7 +234,6 @@ class FrontPageController extends Controller
             ['loc' => route('frontpages.products'), 'priority' => '0.8', 'changefreq' => 'monthly'],
             ['loc' => route('frontpages.blogs.index'), 'priority' => '0.8', 'changefreq' => 'weekly'],
             ['loc' => route('frontpages.events'), 'priority' => '0.8', 'changefreq' => 'weekly'],
-            ['loc' => route('frontpages.gallery'), 'priority' => '0.6', 'changefreq' => 'monthly'],
             ['loc' => route('frontpages.contact'), 'priority' => '0.7', 'changefreq' => 'yearly'],
             ['loc' => route('frontpages.privacy'), 'priority' => '0.3', 'changefreq' => 'yearly'],
             ['loc' => route('frontpages.terms'), 'priority' => '0.3', 'changefreq' => 'yearly'],
@@ -201,7 +244,19 @@ class FrontPageController extends Controller
             ->latest('updated_at')
             ->get(['slug', 'updated_at']);
 
-        $content = view('sitemap', compact('staticPages', 'blogs'))->render();
+        $programs = Program::published()
+            ->latest('updated_at')
+            ->get(['slug', 'updated_at']);
+
+        $products = Product::published()
+            ->latest('updated_at')
+            ->get(['slug', 'updated_at']);
+
+        $events = Event::published()
+            ->latest('updated_at')
+            ->get(['slug', 'updated_at']);
+
+        $content = view('sitemap', compact('staticPages', 'blogs', 'programs', 'products', 'events'))->render();
 
         return response($content, 200, [
             'Content-Type' => 'application/xml',

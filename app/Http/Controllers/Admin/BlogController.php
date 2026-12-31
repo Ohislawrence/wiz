@@ -77,7 +77,7 @@ class BlogController extends Controller
 
         $path = $request->file('upload')->store('blogs/content', 'public');
 
-        $url = Storage::disk('public')->url($path);
+        $url = asset('storage/' . $path);
 
         return response()->json([
             'url' => $url,

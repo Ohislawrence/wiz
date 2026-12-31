@@ -76,7 +76,7 @@
 
 <!-- What We Do & Approach -->
 <section class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-wiz-primary/5 to-transparent"></div>
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-start">
@@ -231,7 +231,7 @@
 
 <!-- Our Impact -->
 <section class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-wiz-primary/5 to-transparent"></div>
+    <div class="absolute inset-0 bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
@@ -264,10 +264,10 @@
 
             <div class="scroll-reveal relative">
                 <div class="relative">
-                    <div class="absolute -inset-4 bg-gradient-to-r from-wiz-primary to-wiz-secondary rounded-3xl opacity-20 blur-2xl"></div>
+                    <div class="absolute -inset-4 bg-wiz-primary rounded-3xl opacity-20 blur-2xl"></div>
                     <div class="relative bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
                         <div class="flex items-center gap-4 mb-8">
-                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-wiz-primary to-wiz-secondary flex items-center justify-center text-white font-bold text-xl">W</div>
+                            <div class="w-14 h-14 rounded-full bg-wiz-primary flex items-center justify-center text-white font-bold text-xl">W</div>
                             <div>
                                 <h4 class="font-outfit font-bold text-xl text-slate-800">Wiz STEAM</h4>
                                 <p class="text-slate-500 text-sm">By Educational Resource Concept</p>

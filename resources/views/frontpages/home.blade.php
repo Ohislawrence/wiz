@@ -44,14 +44,21 @@
 <section class="relative min-h-screen flex items-center overflow-hidden pt-20" id="hero-section">
     <!-- Sliding Background Images -->
     <div class="absolute inset-0" id="hero-slider">
-        @foreach(['image1.JPG', 'image2.JPG', 'image4.jpg'] as $index => $heroImage)
-            @if(file_exists(public_path('images/others/' . $heroImage)))
-                <div class="absolute inset-0 hero-slide {{ $index === 0 ? 'active' : '' }}" data-index="{{ $index }}" style="background-image: url('{{ asset('images/others/' . $heroImage) }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-                    <!-- Dark overlay for readability -->
-                    <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-black/40"></div>
-                </div>
-            @endif
-        @endforeach
+        @if($heroBackgroundImage)
+            <div class="absolute inset-0 hero-slide active" style="background-image: url('{{ asset('storage/' . $heroBackgroundImage) }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                <!-- Dark overlay for readability -->
+                <div class="absolute inset-0 bg-black/50"></div>
+            </div>
+        @else
+            @foreach(['image1.JPG', 'image2.JPG', 'image4.jpg'] as $index => $heroImage)
+                @if(file_exists(public_path('images/others/' . $heroImage)))
+                    <div class="absolute inset-0 hero-slide {{ $index === 0 ? 'active' : '' }}" data-index="{{ $index }}" style="background-image: url('{{ asset('images/others/' . $heroImage) }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                        <!-- Dark overlay for readability -->
+                        <div class="absolute inset-0 bg-black/50"></div>
+                    </div>
+                @endif
+            @endforeach
+        @endif
     </div>
 
     <!-- Grid Pattern Overlay -->
@@ -165,69 +172,11 @@
     </div>
 </section>
 
-<!-- Stats Section -->
-<section id="stats-section" class="py-20 bg-white relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
-                <div class="w-14 h-14 rounded-2xl bg-wiz-primary/10 flex items-center justify-center mx-auto mb-4">
-                    <i data-lucide="school" class="w-7 h-7 text-wiz-primary"></i>
-                </div>
-                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="50">0</div>
-                <p class="text-slate-500 text-sm font-medium">Partner Schools</p>
-            </div>
 
-            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
-                <div class="w-14 h-14 rounded-2xl bg-wiz-secondary/10 flex items-center justify-center mx-auto mb-4">
-                    <i data-lucide="smile" class="w-7 h-7 text-wiz-secondary"></i>
-                </div>
-                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="5000">0</div>
-                <p class="text-slate-500 text-sm font-medium">Happy Students</p>
-            </div>
-
-            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
-                <div class="w-14 h-14 rounded-2xl bg-wiz-accent/10 flex items-center justify-center mx-auto mb-4">
-                    <i data-lucide="graduation-cap" class="w-7 h-7 text-wiz-accent"></i>
-                </div>
-                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="120">0</div>
-                <p class="text-slate-500 text-sm font-medium">Expert Instructors</p>
-            </div>
-
-            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
-                <div class="w-14 h-14 rounded-2xl bg-wiz-success/10 flex items-center justify-center mx-auto mb-4">
-                    <i data-lucide="book-open" class="w-7 h-7 text-wiz-success"></i>
-                </div>
-                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="25">0</div>
-                <p class="text-slate-500 text-sm font-medium">STEAM Modules</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Partner Logos Section -->
-<section class="py-16 bg-white border-y border-slate-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-10 scroll-reveal">
-            <p class="text-slate-400 text-sm font-medium uppercase tracking-wider">Trusted by Leading Schools & Organizations</p>
-        </div>
-        <div class="flex flex-wrap items-center justify-center gap-8 md:gap-12 scroll-reveal">
-            @foreach(['image1.PNG','image2.PNG','image3.PNG','image4.PNG','image5.PNG','image6.PNG','image7.PNG','image8.PNG','image9.PNG','image10.PNG','image11.PNG','image12.PNG'] as $partnerImage)
-                @if(file_exists(public_path('images/partners/' . $partnerImage)))
-                    <div class="h-12 md:h-16 w-auto grayscale hover:grayscale-0 opacity-50 hover:opacity-100 transition-all duration-300 flex items-center">
-                        <img src="{{ asset('images/partners/' . $partnerImage) }}" 
-                             alt="Partner" 
-                             class="h-full w-auto max-w-[120px] object-contain"
-                             loading="lazy">
-                    </div>
-                @endif
-            @endforeach
-        </div>
-    </div>
-</section>
 
 <!-- Why STEAM Section -->
 <section class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-wiz-primary/5 to-transparent"></div>
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="text-center mb-16 scroll-reveal">
@@ -274,108 +223,46 @@
         </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Smart Start -->
-            <div class="service-card scroll-reveal bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
-                <div class="h-48 relative overflow-hidden">
-                    @if(file_exists(public_path('images/others/image10.JPG')))
-                        <img src="{{ asset('images/others/image10.JPG') }}" alt="Smart Start" class="w-full h-full object-cover">
-                    @else
-                        <div class="w-full h-full bg-gradient-to-br from-wiz-primary to-wiz-secondary"></div>
-                    @endif
-                </div>
-                <div class="p-6">
-                    <h3 class="font-outfit font-bold text-xl text-slate-800 mb-2">Smart Start</h3>
-                    <p class="text-slate-500 text-sm mb-4 leading-relaxed">School partnership program integrating STEAM into curriculum for ages 3-18 with labs, competitions, and talent hunts.</p>
-                    <ul class="space-y-2 mb-6">
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            Curriculum Integration
-                        </li>
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            STEAM Lab Setup
-                        </li>
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            Competitions & Awards
-                        </li>
-                    </ul>
-                    <a href="{{ route('frontpages.programs') }}" class="inline-flex items-center gap-2 text-wiz-primary font-semibold text-sm hover:gap-3 transition-all">
-                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                    </a>
-                </div>
-            </div>
+            @forelse($programs as $program)
+                <a href="{{ route('frontpages.programs.show', $program->slug) }}" class="service-card scroll-reveal bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 block">
+                    <div class="h-48 relative overflow-hidden">
+                        @if($program->featured_image)
+                            <img src="{{ $program->featured_image }}" alt="{{ $program->title }}" class="w-full h-full object-cover">
+                        @else
+                            <div class="w-full h-full bg-wiz-primary"></div>
+                        @endif
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-outfit font-bold text-xl text-slate-800 mb-2">{{ $program->title }}</h3>
+                        <p class="text-slate-500 text-sm mb-4 leading-relaxed">{{ $program->excerpt ?: Str::limit(strip_tags($program->description ?? ''), 120) }}</p>
+                        @if(!empty($program->highlights))
+                            <ul class="space-y-2 mb-6">
+                                @foreach(array_slice($program->highlights, 0, 3) as $highlight)
+                                    <li class="flex items-center gap-2 text-sm text-slate-600">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
+                                        {{ $highlight }}
+                                    </li>
+                                @endforeach
+                            </ul>
+                        @endif
+                        <span class="inline-flex items-center gap-2 text-wiz-primary font-semibold text-sm hover:gap-3 transition-all">
+                            Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </span>
+                    </div>
+                </a>
 
-            <!-- STEAM Now -->
-            <div class="service-card scroll-reveal bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
-                <div class="h-48 relative overflow-hidden">
-                    @if(file_exists(public_path('images/others/image6.jpg')))
-                        <img src="{{ asset('images/others/image6.jpg') }}" alt="STEAM Now" class="w-full h-full object-cover">
-                    @else
-                        <div class="w-full h-full bg-gradient-to-br from-wiz-secondary to-wiz-accent"></div>
-                    @endif
+            @empty
+                <div class="col-span-3 text-center py-12 text-slate-500">
+                    Our programs are coming soon. Check back later!
                 </div>
-                <div class="p-6">
-                    <h3 class="font-outfit font-bold text-xl text-slate-800 mb-2">STEAM Now</h3>
-                    <p class="text-slate-500 text-sm mb-4 leading-relaxed">Holiday camp program for ages 3-18 featuring 10+ modules, free kits, competitions, and certificates.</p>
-                    <ul class="space-y-2 mb-6">
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            10+ STEAM Modules
-                        </li>
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            Free STEAM Kits
-                        </li>
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            Certificates & Awards
-                        </li>
-                    </ul>
-                    <a href="{{ route('frontpages.programs') }}" class="inline-flex items-center gap-2 text-wiz-secondary font-semibold text-sm hover:gap-3 transition-all">
-                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Teacher Training -->
-            <div class="service-card scroll-reveal bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
-                <div class="h-48 relative overflow-hidden">
-                    @if(file_exists(public_path('images/others/image9.JPG')))
-                        <img src="{{ asset('images/others/image9.JPG') }}" alt="Teacher Training" class="w-full h-full object-cover">
-                    @else
-                        <div class="w-full h-full bg-gradient-to-br from-wiz-accent to-orange-400"></div>
-                    @endif
-                </div>
-                <div class="p-6">
-                    <h3 class="font-outfit font-bold text-xl text-slate-800 mb-2">Teacher Training</h3>
-                    <p class="text-slate-500 text-sm mb-4 leading-relaxed">E-learning platform upskilling educators with video lessons, curriculum, mentorship, and certification.</p>
-                    <ul class="space-y-2 mb-6">
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            Free K-12 Curriculum
-                        </li>
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            Post-Training Support
-                        </li>
-                        <li class="flex items-center gap-2 text-sm text-slate-600">
-                            <i data-lucide="check-circle-2" class="w-4 h-4 text-wiz-success"></i>
-                            Paid Internship
-                        </li>
-                    </ul>
-                    <a href="{{ route('frontpages.programs') }}" class="inline-flex items-center gap-2 text-wiz-accent font-semibold text-sm hover:gap-3 transition-all">
-                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                    </a>
-                </div>
-            </div>
+            @endforelse
         </div>
     </div>
 </section>
 
 <!-- Products Section -->
 <section class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-wiz-primary/5 to-transparent"></div>
+    <div class="absolute inset-0 bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="text-center mb-16 scroll-reveal">
@@ -384,113 +271,66 @@
             <p class="text-slate-500 text-lg max-w-2xl mx-auto">Tools and resources designed to make STEAM education accessible and engaging.</p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-8">
-            <!-- Chim:bit -->
-            <div class="scroll-reveal bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="flex flex-col md:flex-row gap-6 items-start">
-                    <div class="w-24 h-24 md:w-32 md:h-32 rounded-2xl overflow-hidden flex-shrink-0">
-                        @if(file_exists(public_path('images/products/chim_bit.JPG')))
-                            <img src="{{ asset('images/products/chim_bit.JPG') }}" alt="Chim:bit" class="w-full h-full object-cover">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            @forelse($products as $product)
+                <a href="{{ route('frontpages.products.show', $product->slug) }}" class="scroll-reveal group bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="aspect-square bg-slate-100 relative overflow-hidden">
+                        @if($product->featured_image)
+                            <img src="{{ $product->featured_image }}" alt="{{ $product->name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         @else
-                            <div class="w-full h-full bg-gradient-to-br from-wiz-primary to-wiz-secondary flex items-center justify-center">
-                                <i data-lucide="blocks" class="w-10 h-10 text-white"></i>
+                            <div class="absolute inset-0 flex items-center justify-center text-slate-300">
+                                <i data-lucide="package" class="w-16 h-16"></i>
                             </div>
                         @endif
+                        @if($product->has_discount)
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-wiz-accent text-white text-xs font-semibold">Sale</span>
+                        @endif
                     </div>
-                    <div>
-                        <h3 class="font-outfit font-bold text-2xl text-slate-800 mb-2">Chim:bit</h3>
-                        <p class="text-slate-500 mb-4 leading-relaxed">Build your own robots with interchangeable bricks! Construct vehicles, machines, and systems, then program them to perform amazing tasks.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 rounded-full bg-wiz-primary/10 text-wiz-primary text-xs font-medium">Ages 6-14+</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-secondary/10 text-wiz-secondary text-xs font-medium">20+ Models</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-accent/10 text-wiz-accent text-xs font-medium">50+ Projects</span>
+                    <div class="p-4">
+                        <h3 class="font-outfit font-bold text-slate-800 group-hover:text-wiz-primary transition-colors line-clamp-1">{{ $product->name }}</h3>
+                        <p class="text-slate-500 text-xs mb-2">{{ \App\Models\Product::categories()[$product->category] ?? $product->category }}</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                @if($product->has_discount)
+                                    <span class="text-slate-400 line-through text-sm">₦{{ number_format($product->price) }}</span>
+                                @endif
+                                <span class="font-outfit font-bold text-wiz-primary">₦{{ number_format($product->display_price) }}</span>
+                            </div>
+                            <span class="text-wiz-primary font-semibold text-sm">Shop</span>
                         </div>
-                        <p class="text-sm text-slate-600 italic">"Empowering every child to engineer solutions to real-life problems."</p>
                     </div>
-                </div>
-            </div>
+                </a>
 
-            <!-- Curriculum -->
-            <div class="scroll-reveal bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="flex flex-col md:flex-row gap-6 items-start">
-                    <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-wiz-secondary to-wiz-accent flex items-center justify-center flex-shrink-0">
-                        <i data-lucide="book-marked" class="w-10 h-10 text-white"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-outfit font-bold text-2xl text-slate-800 mb-2">STEAM Curriculum</h3>
-                        <p class="text-slate-500 mb-4 leading-relaxed">Standard-based sequence of planned STEAM experiences aligned with objectives. Links different subjects across three educational domains.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 rounded-full bg-wiz-primary/10 text-wiz-primary text-xs font-medium">7+ Modules</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-secondary/10 text-wiz-secondary text-xs font-medium">Year 1-5</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-success/10 text-wiz-success text-xs font-medium">Project Based</span>
-                        </div>
-                        <p class="text-sm text-slate-600 italic">"Empowering children to explore, invent and innovate."</p>
-                    </div>
-                </div>
-            </div>
+            @empty
+                <div class="col-span-4 text-center py-12 text-slate-500">Our products are coming soon. Check back later!</div>
+            @endforelse
+        </div>
 
-            <!-- Activity Books -->
-            <div class="scroll-reveal bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="flex flex-col md:flex-row gap-6 items-start">
-                    <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-wiz-accent to-orange-400 flex items-center justify-center flex-shrink-0">
-                        <i data-lucide="pencil" class="w-10 h-10 text-white"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-outfit font-bold text-2xl text-slate-800 mb-2">Activity Books</h3>
-                        <p class="text-slate-500 mb-4 leading-relaxed">Five comprehensive books for primary school covering coding, robotics, animation, AI, mobile app development, and SDGs.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 rounded-full bg-wiz-primary/10 text-wiz-primary text-xs font-medium">5 Books</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-secondary/10 text-wiz-secondary text-xs font-medium">Primary School</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-accent/10 text-wiz-accent text-xs font-medium">Step-by-Step</span>
-                        </div>
-                        <p class="text-sm text-slate-600 italic">"Develop solutions that address social and environmental issues."</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Teachers Guide -->
-            <div class="scroll-reveal bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-all duration-300">
-                <div class="flex flex-col md:flex-row gap-6 items-start">
-                    <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-wiz-success to-teal-400 flex items-center justify-center flex-shrink-0">
-                        <i data-lucide="clipboard-list" class="w-10 h-10 text-white"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-outfit font-bold text-2xl text-slate-800 mb-2">Teachers Guide</h3>
-                        <p class="text-slate-500 mb-4 leading-relaxed">Clear, concise lesson plans and content that any teacher can follow regardless of STEAM experience. Includes interdisciplinary activities.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 rounded-full bg-wiz-primary/10 text-wiz-primary text-xs font-medium">7+ Modules</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-secondary/10 text-wiz-secondary text-xs font-medium">Easy to Follow</span>
-                            <span class="px-3 py-1 rounded-full bg-wiz-success/10 text-wiz-success text-xs font-medium">Instructional Tools</span>
-                        </div>
-                        <p class="text-sm text-slate-600 italic">"Any teacher can implement STEAM education effectively."</p>
-                    </div>
-                </div>
-            </div>
+        <div class="text-center mt-12">
+            <a href="{{ route('frontpages.products') }}" class="inline-flex items-center gap-2 text-wiz-primary font-semibold hover:gap-3 transition-all group">
+                View All Products
+                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+            </a>
         </div>
     </div>
 </section>
 
-<!-- Upcoming Events Section -->
-@if($upcomingEvents->count() > 0)
+<!-- Events Section -->
+@if($events->count() > 0)
 <section class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-wiz-accent/5 to-transparent"></div>
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-wiz-accent/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12 scroll-reveal">
-            <div>
-                <span class="inline-block px-4 py-1.5 rounded-full bg-wiz-accent/10 text-wiz-accent font-medium text-sm mb-4">Upcoming Events</span>
-                <h2 class="font-outfit font-bold text-3xl sm:text-4xl text-slate-800">Join Our <span class="gradient-text">Events</span></h2>
-            </div>
-            <a href="{{ route('frontpages.events') }}" class="inline-flex items-center gap-2 text-wiz-accent font-semibold hover:gap-3 transition-all group">
-                View All Events
-                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
-            </a>
+        <div class="text-center mb-16 scroll-reveal">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-wiz-accent/10 text-wiz-accent font-medium text-sm mb-4">Our Events</span>
+            <h2 class="font-outfit font-bold text-3xl sm:text-4xl lg:text-5xl text-slate-800 mb-4">Join Our <span class="gradient-text">Events</span></h2>
+            <p class="text-slate-500 text-lg max-w-2xl mx-auto">Explore our workshops, STEAM camps, and competitions designed to inspire the next generation of innovators.</p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8">
-            @foreach($upcomingEvents as $event)
+            @foreach($events as $event)
                 <a href="{{ route('frontpages.events.show', $event->slug) }}" class="scroll-reveal group bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                    <div class="h-44 bg-gradient-to-br from-wiz-accent to-orange-400 relative overflow-hidden">
+                    <div class="h-44 bg-wiz-accent relative overflow-hidden">
                         @if($event->featured_image)
                             <img src="{{ $event->featured_image }}" alt="{{ $event->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         @else
@@ -523,13 +363,20 @@
                 </a>
             @endforeach
         </div>
+
+        <div class="text-center mt-12">
+            <a href="{{ route('frontpages.events') }}" class="inline-flex items-center gap-2 text-wiz-accent font-semibold hover:gap-3 transition-all group">
+                View All Events
+                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
     </div>
 </section>
 @endif
 
 <!-- Blog Section -->
 <section class="py-24 bg-white relative overflow-hidden">
-    <div class="absolute top-0 left-0 w-1/3 h-full bg-gradient-to-r from-wiz-primary/5 to-transparent"></div>
+    <div class="absolute top-0 left-0 w-1/3 h-full bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <!-- Section Header -->
@@ -548,7 +395,7 @@
         <div class="grid md:grid-cols-3 gap-6">
             @forelse($latestBlogs as $blog)
                 <a href="{{ route('frontpages.blogs.show', $blog->slug) }}" class="blog-card scroll-reveal group bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-                    <div class="h-44 bg-gradient-to-br from-wiz-secondary to-wiz-accent relative overflow-hidden">
+                    <div class="h-44 bg-wiz-secondary relative overflow-hidden">
                         @if($blog->featured_image)
                             <img src="{{ $blog->featured_image }}" alt="{{ $blog->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         @else
@@ -581,6 +428,121 @@
         </div>
     </div>
 </section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="py-24 bg-slate-50 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 scroll-reveal">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-wiz-warning/10 text-wiz-warning font-medium text-sm mb-4">Testimonials</span>
+            <h2 class="font-outfit font-bold text-3xl sm:text-4xl lg:text-5xl text-slate-800 mb-4">What People <span class="gradient-text">Say</span></h2>
+            <p class="text-slate-500 text-lg max-w-2xl mx-auto">Hear from schools, teachers, and parents who trust Wiz STEAM.</p>
+        </div>
+
+        @if($testimonialVideoId)
+            <div class="max-w-3xl mx-auto mb-16 scroll-reveal">
+                <div class="relative aspect-video rounded-2xl overflow-hidden shadow-xl bg-slate-900">
+                    <div id="testimonial-video" class="absolute inset-0" data-video-id="{{ $testimonialVideoId }}"></div>
+                </div>
+            </div>
+        @endif
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            @forelse($testimonials as $testimonial)
+                <a href="{{ $testimonial->link ?: '#' }}" target="_blank" rel="noopener noreferrer" class="scroll-reveal block bg-white rounded-2xl p-6 border border-slate-100 hover:shadow-lg transition-all duration-300">
+                    <p class="text-slate-600 leading-relaxed mb-4">"{{ $testimonial->content }}"</p>
+                    <div class="flex items-center gap-3">
+                        @if($testimonial->featured_image)
+                            <img src="{{ $testimonial->featured_image }}" alt="{{ $testimonial->name }}" class="w-12 h-12 rounded-full object-cover flex-shrink-0">
+                        @else
+                            <div class="w-12 h-12 rounded-full bg-wiz-primary/10 flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="user" class="w-6 h-6 text-wiz-primary"></i>
+                            </div>
+                        @endif
+                        <div>
+                            <h4 class="font-outfit font-bold text-slate-800">{{ $testimonial->name }}</h4>
+                            @if($testimonial->role)
+                                <p class="text-slate-500 text-sm">{{ $testimonial->role }}</p>
+                            @endif
+                        </div>
+                    </div>
+                </a>
+            @empty
+                <div class="col-span-3 text-center py-12 text-slate-500">
+                    Testimonials coming soon.
+                </div>
+            @endforelse
+        </div>
+    </div>
+</section>
+
+<style>
+    #testimonial-video iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const container = document.getElementById('testimonial-video');
+        const section = document.getElementById('testimonials');
+        if (!container || !section || !container.dataset.videoId) return;
+
+        let player = null;
+        let ready = false;
+
+        function createPlayer() {
+            player = new YT.Player(container, {
+                width: '100%',
+                height: '100%',
+                videoId: container.dataset.videoId,
+                playerVars: {
+                    autoplay: 0,
+                    mute: 1,
+                    controls: 1,
+                    loop: 1,
+                    playlist: container.dataset.videoId,
+                    playsinline: 1,
+                    rel: 0
+                },
+                events: {
+                    onReady: function() { ready = true; }
+                }
+            });
+        }
+
+        if (typeof YT !== 'undefined' && typeof YT.Player !== 'undefined') {
+            createPlayer();
+        } else {
+            if (!document.getElementById('yt-iframe-api')) {
+                const tag = document.createElement('script');
+                tag.id = 'yt-iframe-api';
+                tag.src = 'https://www.youtube.com/iframe_api';
+                document.head.appendChild(tag);
+            }
+            window.onYouTubeIframeAPIReady = createPlayer;
+        }
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (!ready || !player) return;
+                    if (entry.isIntersecting) {
+                        player.mute();
+                        player.playVideo();
+                    } else {
+                        player.pauseVideo();
+                    }
+                });
+            }, { threshold: 0.25 });
+
+            observer.observe(section);
+        }
+    });
+</script>
 
 <!-- CTA Section -->
 <section class="py-24 relative overflow-hidden">
@@ -645,6 +607,77 @@
                 </div>
                 <h4 class="font-outfit font-bold text-lg text-slate-800 mb-2">After-Sale Support</h4>
                 <p class="text-slate-500 text-sm">Dedicated support team for all products and services.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section id="stats-section" class="py-20 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                <div class="w-14 h-14 rounded-2xl bg-wiz-primary/10 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="school" class="w-7 h-7 text-wiz-primary"></i>
+                </div>
+                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="50">0</div>
+                <p class="text-slate-500 text-sm font-medium">Partner Schools</p>
+            </div>
+
+            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                <div class="w-14 h-14 rounded-2xl bg-wiz-secondary/10 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="smile" class="w-7 h-7 text-wiz-secondary"></i>
+                </div>
+                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="5000">0</div>
+                <p class="text-slate-500 text-sm font-medium">Happy Students</p>
+            </div>
+
+            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                <div class="w-14 h-14 rounded-2xl bg-wiz-accent/10 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="graduation-cap" class="w-7 h-7 text-wiz-accent"></i>
+                </div>
+                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="120">0</div>
+                <p class="text-slate-500 text-sm font-medium">Expert Instructors</p>
+            </div>
+
+            <div class="stat-card bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                <div class="w-14 h-14 rounded-2xl bg-wiz-success/10 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="book-open" class="w-7 h-7 text-wiz-success"></i>
+                </div>
+                <div class="counter font-outfit font-bold text-3xl text-slate-800 mb-1" data-target="25">0</div>
+                <p class="text-slate-500 text-sm font-medium">STEAM Modules</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Partner Logos Section -->
+<section class="py-16 bg-white border-y border-slate-100 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 scroll-reveal">
+            <p class="text-slate-400 text-sm font-medium uppercase tracking-wider">Partners Who Trust Us</p>
+        </div>
+    </div>
+
+    <div class="marquee">
+        <div class="marquee-track flex w-max">
+            <div class="flex items-center gap-8 md:gap-12 pr-8 md:pr-12 shrink-0">
+                @foreach(['image1.PNG','image2.PNG','image3.PNG','image4.PNG','image5.PNG','image6.PNG','image7.PNG','image8.PNG','image9.PNG','image10.PNG','image11.PNG','image12.PNG'] as $partnerImage)
+                    @if(file_exists(public_path('images/partners/' . $partnerImage)))
+                        <div class="h-12 md:h-16 w-auto grayscale hover:grayscale-0 opacity-50 hover:opacity-100 transition-all duration-300 flex items-center shrink-0">
+                            <img src="{{ asset('images/partners/' . $partnerImage) }}" alt="Partner" class="h-full w-auto max-w-[120px] object-contain">
+                        </div>
+                    @endif
+                @endforeach
+            </div>
+            <div class="flex items-center gap-8 md:gap-12 pr-8 md:pr-12 shrink-0" aria-hidden="true">
+                @foreach(['image1.PNG','image2.PNG','image3.PNG','image4.PNG','image5.PNG','image6.PNG','image7.PNG','image8.PNG','image9.PNG','image10.PNG','image11.PNG','image12.PNG'] as $partnerImage)
+                    @if(file_exists(public_path('images/partners/' . $partnerImage)))
+                        <div class="h-12 md:h-16 w-auto grayscale hover:grayscale-0 opacity-50 hover:opacity-100 transition-all duration-300 flex items-center shrink-0">
+                            <img src="{{ asset('images/partners/' . $partnerImage) }}" alt="" class="h-full w-auto max-w-[120px] object-contain">
+                        </div>
+                    @endif
+                @endforeach
             </div>
         </div>
     </div>
@@ -721,6 +754,17 @@
     }
     .hero-slide.active {
         opacity: 1;
+    }
+</style>
+@endpush
+
+@push('styles')
+<style>
+    .marquee { overflow: hidden; }
+    .marquee-track { animation: marquee-scroll 30s linear infinite; }
+    @keyframes marquee-scroll {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
     }
 </style>
 @endpush

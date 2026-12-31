@@ -125,7 +125,7 @@
                 </div>
 
                 @if($event->registration_link)
-                    <div class="mt-10 p-6 bg-gradient-to-br from-wiz-primary/5 to-wiz-secondary/5 rounded-xl border border-wiz-primary/10">
+                    <div class="mt-10 p-6 bg-wiz-primary/5 rounded-xl border border-wiz-primary/10">
                         <div class="flex items-center gap-4">
                             <div class="w-12 h-12 rounded-xl bg-wiz-primary/10 flex items-center justify-center flex-shrink-0">
                                 <i data-lucide="clipboard-list" class="w-6 h-6 text-wiz-primary"></i>
@@ -245,7 +245,7 @@
                 </div>
 
                 <!-- Contact Card -->
-                <div class="scroll-reveal bg-gradient-to-br from-wiz-primary to-wiz-secondary rounded-2xl p-6 text-white">
+                <div class="scroll-reveal bg-wiz-primary rounded-2xl p-6 text-white">
                     <div class="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center mb-4">
                         <i data-lucide="help-circle" class="w-5 h-5"></i>
                     </div>
@@ -279,7 +279,7 @@
         <div class="grid md:grid-cols-3 gap-8">
             @foreach($relatedEvents as $related)
                 <a href="{{ route('frontpages.events.show', $related->slug) }}" class="scroll-reveal group bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
-                    <div class="h-40 bg-gradient-to-br from-wiz-primary to-wiz-secondary relative overflow-hidden">
+                    <div class="h-40 bg-wiz-primary relative overflow-hidden">
                         @if($related->featured_image)
                             <img src="{{ $related->featured_image }}" alt="{{ $related->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         @else

@@ -69,6 +69,9 @@
                 <a href="mailto:wizsteamnigeria@gmail.com" class="text-wiz-primary font-semibold hover:underline text-sm break-all">
                     wizsteamnigeria@gmail.com
                 </a>
+                <a href="mailto:wizsteammanagement@gmail.com" class="text-wiz-primary font-semibold hover:underline text-sm break-all">
+                    wizsteammanagement@gmail.com
+                </a>
             </div>
 
             <!-- Phone -->
@@ -81,6 +84,9 @@
                 <a href="tel:+2349074022886" class="text-wiz-secondary font-semibold hover:underline text-sm">
                     +234 907 402 2886
                 </a>
+                <a href="tel:+2349159748589" class="text-wiz-secondary font-semibold hover:underline text-sm">
+                    0915 974 8589
+                </a>
             </div>
 
             <!-- Social -->
@@ -92,6 +98,9 @@
                 <p class="text-slate-500 mb-4 text-sm">Stay updated with our latest programs and events.</p>
                 <div class="flex justify-center gap-4">
                     <a href="https://instagram.com/wizsteam" target="_blank" class="w-10 h-10 rounded-full bg-wiz-primary/10 flex items-center justify-center hover:bg-wiz-primary hover:text-white text-wiz-primary transition-all">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.instagram.com/chim.bit_robotics_kits/" target="_blank" class="w-10 h-10 rounded-full bg-wiz-primary/10 flex items-center justify-center hover:bg-wiz-primary hover:text-white text-wiz-primary transition-all">
                         <i data-lucide="instagram" class="w-5 h-5"></i>
                     </a>
                     <a href="https://youtube.com/@WizSTEAMNigeria" target="_blank" class="w-10 h-10 rounded-full bg-red-500/10 flex items-center justify-center hover:bg-red-500 hover:text-white text-red-500 transition-all">
@@ -108,7 +117,7 @@
 
 <!-- Contact Form + Info -->
 <section class="py-24 bg-slate-50 relative overflow-hidden">
-    <div class="absolute top-0 left-0 w-1/3 h-full bg-gradient-to-r from-wiz-primary/5 to-transparent"></div>
+    <div class="absolute top-0 left-0 w-1/3 h-full bg-wiz-primary/5"></div>
     
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid lg:grid-cols-5 gap-12">
@@ -231,7 +240,7 @@
                 </div>
 
                 <!-- FAQ Teaser -->
-                <div class="scroll-reveal bg-gradient-to-br from-wiz-primary to-wiz-secondary rounded-2xl p-8 text-white">
+                <div class="scroll-reveal bg-wiz-primary rounded-2xl p-8 text-white">
                     <div class="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center mb-4">
                         <i data-lucide="help-circle" class="w-6 h-6 text-white"></i>
                     </div>

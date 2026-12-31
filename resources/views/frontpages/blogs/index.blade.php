@@ -76,7 +76,7 @@
             @forelse($blogs as $blog)
                 <article class="blog-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300 group" data-category="{{ $blog->category ?? 'uncategorized' }}">
                     <a href="{{ route('frontpages.blogs.show', $blog->slug) }}">
-                        <div class="h-48 bg-gradient-to-br from-wiz-primary to-wiz-secondary relative overflow-hidden">
+                        <div class="h-48 bg-wiz-primary relative overflow-hidden">
                             @if($blog->featured_image)
                                 <img src="{{ $blog->featured_image }}" alt="{{ $blog->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             @else

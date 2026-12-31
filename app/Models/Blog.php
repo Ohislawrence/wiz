@@ -5,7 +5,6 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
-use Illuminate\Support\Facades\Storage;
 
 class Blog extends Model
 {
@@ -61,7 +60,7 @@ class Blog extends Model
                 }
 
                 // Otherwise, it's a storage path
-                return Storage::disk('public')->url($value);
+                return asset('storage/' . $value);
             },
         );
     }

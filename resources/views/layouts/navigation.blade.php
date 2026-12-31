@@ -22,6 +22,21 @@
                         <x-nav-link :href="route('admin.events.index')" :active="request()->routeIs('admin.events.*')">
                             {{ __('Manage Events') }}
                         </x-nav-link>
+                        <x-nav-link :href="route('admin.programs.index')" :active="request()->routeIs('admin.programs.*')">
+                            {{ __('Manage Programs') }}
+                        </x-nav-link>
+                        <x-nav-link :href="route('admin.testimonials.index')" :active="request()->routeIs('admin.testimonials.*')">
+                            {{ __('Manage Testimonials') }}
+                        </x-nav-link>
+                        <x-nav-link :href="route('admin.products.index')" :active="request()->routeIs('admin.products.*')">
+                            {{ __('Manage Products') }}
+                        </x-nav-link>
+                        <x-nav-link :href="route('admin.orders.index')" :active="request()->routeIs('admin.orders.*')">
+                            {{ __('Orders') }}
+                        </x-nav-link>
+                        <x-nav-link :href="route('admin.settings.index')" :active="request()->routeIs('admin.settings.*')">
+                            {{ __('Settings') }}
+                        </x-nav-link>
                     @endrole
 
                     @role('user')
@@ -65,6 +80,21 @@
                             </x-dropdown-link>
                             <x-dropdown-link :href="route('admin.events.index')">
                                 {{ __('Manage Events') }}
+                            </x-dropdown-link>
+                            <x-dropdown-link :href="route('admin.programs.index')">
+                                {{ __('Manage Programs') }}
+                            </x-dropdown-link>
+                            <x-dropdown-link :href="route('admin.testimonials.index')">
+                                {{ __('Manage Testimonials') }}
+                            </x-dropdown-link>
+                            <x-dropdown-link :href="route('admin.products.index')">
+                                {{ __('Manage Products') }}
+                            </x-dropdown-link>
+                            <x-dropdown-link :href="route('admin.orders.index')">
+                                {{ __('Orders') }}
+                            </x-dropdown-link>
+                            <x-dropdown-link :href="route('admin.settings.index')">
+                                {{ __('Settings') }}
                             </x-dropdown-link>
                         @endrole
 
@@ -110,6 +140,21 @@
                 </x-responsive-nav-link>
                 <x-responsive-nav-link :href="route('admin.events.index')" :active="request()->routeIs('admin.events.*')">
                     {{ __('Manage Events') }}
+                </x-responsive-nav-link>
+                <x-responsive-nav-link :href="route('admin.programs.index')" :active="request()->routeIs('admin.programs.*')">
+                    {{ __('Manage Programs') }}
+                </x-responsive-nav-link>
+                <x-responsive-nav-link :href="route('admin.testimonials.index')" :active="request()->routeIs('admin.testimonials.*')">
+                    {{ __('Manage Testimonials') }}
+                </x-responsive-nav-link>
+                <x-responsive-nav-link :href="route('admin.products.index')" :active="request()->routeIs('admin.products.*')">
+                    {{ __('Manage Products') }}
+                </x-responsive-nav-link>
+                <x-responsive-nav-link :href="route('admin.orders.index')" :active="request()->routeIs('admin.orders.*')">
+                    {{ __('Orders') }}
+                </x-responsive-nav-link>
+                <x-responsive-nav-link :href="route('admin.settings.index')" :active="request()->routeIs('admin.settings.*')">
+                    {{ __('Settings') }}
                 </x-responsive-nav-link>
             @endrole
 
